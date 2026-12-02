@@ -35,6 +35,7 @@ public class TablaHashEncadenada {
         cantidadElementos++;
     }
 
+        // TODO 2: Busqueda en lista enlazada de la cubeta
     public String buscar(String clave) {
         int indice = calcularIndice(clave);
         NodoHash actual = tabla[indice];
