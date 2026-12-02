@@ -68,7 +68,8 @@ public class TablaHashEncadenada {
         }
         return false;
     }
-
+    
+    // TODO 4: Calculo del factor de carga lambda
     public double calcularFactorCarga() {
         return (double) cantidadElementos / capacidad;
     }
