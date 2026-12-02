@@ -48,6 +48,7 @@ public class TablaHashEncadenada {
         return null;
     }
 
+    // TODO 3: Eliminacion reconectando nodos
     public boolean eliminar(String clave) {
         int indice = calcularIndice(clave);
         NodoHash actual = tabla[indice];
