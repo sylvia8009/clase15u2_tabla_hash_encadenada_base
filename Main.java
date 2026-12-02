@@ -11,6 +11,7 @@ public class Main {
         System.out.println("Buscar B0: " + directorio.buscar("B0"));
 
         System.out.println("\n--- Pruebas de colisiones, actualizacion y eliminacion ---");
+        // TODO 5: Pruebas de colisiones, actualizacion y eliminacion
         directorio.insertar("D0", "Diego Ortiz");
         directorio.insertar("E2", "Elena Ruiz");
         directorio.insertar("A1", "Ana Torres Actualizada");
